@@ -16,4 +16,6 @@ Working code for every chapter of **Breaking Into AI: The Complete Roadmap to Be
 
 The CineMatch running example evolves across these repos from a NumPy similarity engine into a deployed, monitored, multi-tool AI agent.
 
+⚡ **[Current models, prices & framework notes](../CURRENT.md)** — the living document referenced in the book's preface. Updated as the landscape moves; trust it over the printed snapshot.
+
 📖 Book website: [breakingintoai.com](https://breakingintoai.com)
